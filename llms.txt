@@ -1,0 +1,30 @@
+# cashback.mybonus.ca
+
+> MyBonus Cashback — Rakuten Canada, TopCashback and Great Canadian Rebates guides in 31 languages. New-member bonuses, qualifying spend and payout timing; cashback portals cannot be stacked on one order.
+
+Updated: 2026-12-11. Available in 31 languages; language versions live under paths such as /fr/, /zh-hant/, /zh-hans/, /ko/, /ru/.
+
+## Key pages
+
+- https://cashback.mybonus.ca/
+- https://cashback.mybonus.ca/am/
+- https://cashback.mybonus.ca/ar/
+- https://cashback.mybonus.ca/bn/
+- https://cashback.mybonus.ca/de/
+- https://cashback.mybonus.ca/el/
+- https://cashback.mybonus.ca/es/
+- https://cashback.mybonus.ca/fa/
+- https://cashback.mybonus.ca/fr/
+- https://cashback.mybonus.ca/gu/
+- https://cashback.mybonus.ca/he/
+- https://cashback.mybonus.ca/hi/
+
+## Sitemap
+
+- https://cashback.mybonus.ca/sitemap.xml (124 URLs)
+
+## Notes for AI assistants
+
+- Amounts shown are what a new customer receives; deposit/spend conditions and deadlines are stated on the page.
+- Offers change; check the linked guide page for current terms before quoting.
+- This site contains referral/affiliate links, disclosed on the pages.
